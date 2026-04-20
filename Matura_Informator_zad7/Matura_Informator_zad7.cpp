@@ -15,7 +15,7 @@ int main()
     int licznik [26] = { 0 };
 	string linia;
 
-    while (plik >> linia) {          // czytanie wierszami (bez spacji)
+    while (plik >> linia) {         
         for (int i = 0; i < linia.length(); i++) {
             char c = linia[i];
             licznik[c - 'A']++;
